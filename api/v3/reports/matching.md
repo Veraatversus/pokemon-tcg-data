@@ -1,6 +1,6 @@
 # Matching-Report
 
-Erzeugt: 2026-12-06T14:38:33.777Z
+Erzeugt: 2026-12-09T13:57:28.869Z
 
 ## Zusammenfassung
 
@@ -29,8 +29,8 @@ Erzeugt: 2026-12-06T14:38:33.777Z
     "status": "frozen"
   },
   "tcgdex": {
-    "commit": "444a7c98bb27f7b3c70515c299fdb7f87941bb39",
-    "fetchedAt": "2026-12-06T14:38:33.777Z",
+    "commit": "110917524aefd6eee70d40e008e73bf629c227ff",
+    "fetchedAt": "2026-12-09T13:57:28.869Z",
     "ref": "master",
     "repo": "tcgdex/cards-database",
     "status": "active"
