@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:38:33.777Z",
+  "generatedAt": "2026-12-09T13:57:28.869Z",
   "sources": {
     "pokemontcg": {
       "commit": "bc4a5871a2468e9f3fb8aaf0916c72255ed90d99",
@@ -9,8 +9,8 @@
       "status": "frozen"
     },
     "tcgdex": {
-      "commit": "444a7c98bb27f7b3c70515c299fdb7f87941bb39",
-      "fetchedAt": "2026-12-06T14:38:33.777Z",
+      "commit": "110917524aefd6eee70d40e008e73bf629c227ff",
+      "fetchedAt": "2026-12-09T13:57:28.869Z",
       "ref": "master",
       "repo": "tcgdex/cards-database",
       "status": "active"
