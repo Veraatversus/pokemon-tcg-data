@@ -37,7 +37,7 @@
 | base3 | 1526 | 62 | 62 | 0 | 100 % | tcgdex 62 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1526&sortBy=collectorsnumber_asc&perSite=100&site=1) |
 | base4 | 1527 | 130 | 130 | 0 | 100 % | tcgdex 130 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1527&sortBy=collectorsnumber_asc&perSite=100&site=1) |
 | base5 | 1528 | 83 | 83 | 0 | 100 % | tcgdex 66, stabilityKept 17 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1528&sortBy=collectorsnumber_asc&perSite=100&site=1) |
-| base6 | 1535 | 110 | 110 | 0 | 100 % | tcgdex 108, matched 2 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1535&sortBy=collectorsnumber_asc&perSite=100&site=1) |
+| base6 | 1535 | 110 | 110 | 0 | 100 % | tcgdex 108, stabilityKept 2 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1535&sortBy=collectorsnumber_asc&perSite=100&site=1) |
 | basep | 1607 | 53 | 53 | 0 | 100 % | tcgdex 42, matched 9, stabilityKept 2 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1607&sortBy=collectorsnumber_asc&perSite=100&site=1) |
 | bp | 1605 | 9 | 9 | 0 | 100 % | tcgdex 5, stabilityKept 4 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1605&sortBy=collectorsnumber_asc&perSite=100&site=1) |
 | bw1 | 1571 | 115 | 115 | 0 | 100 % | tcgdex 115 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1571&sortBy=collectorsnumber_asc&perSite=100&site=1) |
@@ -197,7 +197,7 @@
 | xy4 | 1521 | 124 | 124 | 0 | 100 % | customSet 124 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1521&sortBy=collectorsnumber_asc&perSite=100&site=1) |
 | xy5 | 1585 | 164 | 164 | 0 | 100 % | tcgdex 130, matched 1, stabilityKept 33 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1585&sortBy=collectorsnumber_asc&perSite=100&site=1) |
 | xy6 | 1649 | 112 | 112 | 0 | 100 % | customSet 112 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1649&sortBy=collectorsnumber_asc&perSite=100&site=1) |
-| xy7 | 1660 | 101 | 101 | 0 | 100 % | tcgdex 86, stabilityKept 15 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1660&sortBy=collectorsnumber_asc&perSite=100&site=1) |
+| xy7 | 1660 | 101 | 101 | 0 | 100 % | tcgdex 100, stabilityKept 1 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1660&sortBy=collectorsnumber_asc&perSite=100&site=1) |
 | xy8 | 1678 | 165 | 165 | 0 | 100 % | customSet 165 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1678&sortBy=collectorsnumber_asc&perSite=100&site=1) |
 | xy9 | 1687 | 126 | 126 | 0 | 100 % | customSet 126 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1687&sortBy=collectorsnumber_asc&perSite=100&site=1) |
 | xyp | 1612 | 216 | 216 | 0 | 100 % | customSet 216 | [Suche](https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1612&sortBy=collectorsnumber_asc&perSite=100&site=1) |
