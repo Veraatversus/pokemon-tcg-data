@@ -517,16 +517,17 @@
       "cards": 110,
       "coverage": {
         "bySource": {
-          "matched": 2,
+          "stabilityKept": 2,
           "tcgdex": 108
         },
         "cards": 110,
         "withId": 110
       },
       "expansionId": 1535,
-      "matched": 2,
+      "matched": 0,
       "missing": 0,
       "searchUrl": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1535&sortBy=collectorsnumber_asc&perSite=100&site=1",
+      "stabilityKept": 2,
       "tcgdex": 108
     },
     "basep": {
@@ -3260,11 +3261,10 @@
     "xy7": {
       "ambiguous": 0,
       "cards": 101,
-      "corrected": 1,
       "coverage": {
         "bySource": {
-          "stabilityKept": 15,
-          "tcgdex": 86
+          "stabilityKept": 1,
+          "tcgdex": 100
         },
         "cards": 101,
         "withId": 101
@@ -3273,8 +3273,8 @@
       "matched": 0,
       "missing": 0,
       "searchUrl": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchMode=v2&idCategory=51&idExpansion=1660&sortBy=collectorsnumber_asc&perSite=100&site=1",
-      "stabilityKept": 15,
-      "tcgdex": 86
+      "stabilityKept": 1,
+      "tcgdex": 100
     },
     "xy8": {
       "ambiguous": 0,
@@ -3347,7 +3347,7 @@
   "customSets": {
     "ambiguous": [],
     "applied": 6889,
-    "changed": 940,
+    "changed": 829,
     "conflicts": [],
     "dropped": [],
     "missingProducts": [],
@@ -4389,66 +4389,6 @@
       "xy6-92",
       "xy6-92a"
     ],
-    "284188": [
-      "xy7-7",
-      "xy7-84"
-    ],
-    "284191": [
-      "xy7-10",
-      "xy7-11"
-    ],
-    "284195": [
-      "xy7-14",
-      "xy7-15"
-    ],
-    "284198": [
-      "xy7-17",
-      "xy7-18"
-    ],
-    "284206": [
-      "xy7-25",
-      "xy7-86"
-    ],
-    "284208": [
-      "xy7-27",
-      "xy7-87"
-    ],
-    "284212": [
-      "xy7-31",
-      "xy7-32"
-    ],
-    "284216": [
-      "xy7-35",
-      "xy7-41"
-    ],
-    "284217": [
-      "xy7-36",
-      "xy7-89"
-    ],
-    "284218": [
-      "xy7-37",
-      "xy7-90"
-    ],
-    "284223": [
-      "xy7-42",
-      "xy7-91"
-    ],
-    "284230": [
-      "xy7-49",
-      "xy7-50"
-    ],
-    "284238": [
-      "xy7-57",
-      "xy7-93"
-    ],
-    "284245": [
-      "xy7-64",
-      "xy7-67"
-    ],
-    "284249": [
-      "xy7-68",
-      "xy7-94"
-    ],
     "284256": [
       "xy7-75",
       "xy7-75a"
@@ -4606,10 +4546,10 @@
     ]
   },
   "duplicates": {
-    "cards": 488,
-    "corrected": 114,
-    "ids": 242,
-    "kept": 374
+    "cards": 458,
+    "corrected": 113,
+    "ids": 227,
+    "kept": 345
   },
   "expansionMismatch": {
     "cards": [
@@ -5683,13 +5623,6 @@
         "oldExpansion": 1585,
         "oldId": 273615,
         "reason": "dropped-shared-mismatch"
-      },
-      {
-        "cardKey": "xy7-67",
-        "newId": null,
-        "oldExpansion": 1660,
-        "oldId": 284245,
-        "reason": "dropped-shared-mismatch"
       }
     ],
     "foreignNameOkBySet": {
@@ -6054,14 +5987,14 @@
       }
     ],
     "totals": {
-      "checked": 16454,
+      "checked": 16460,
       "corrected": 1,
-      "dropped": 13,
-      "droppedShared": 11,
+      "dropped": 12,
+      "droppedShared": 10,
       "foreignNameOk": 1213,
       "keptMismatch": 137,
       "noSetExpansion": 0,
-      "ok": 15087,
+      "ok": 15094,
       "unknownProduct": 3
     }
   },
@@ -6140,7 +6073,7 @@
     "orderedRejected": 2,
     "override": 35,
     "oversizeExcluded": 4,
-    "versionSuffixSkipped": 390
+    "versionSuffixSkipped": 387
   },
   "setsWithoutExpansion": [
     {
@@ -6390,6 +6323,20 @@
       "productId": 274133,
       "source": "corrected",
       "todayId": 274133,
+      "todaySource": "tcgdex"
+    },
+    {
+      "cardKey": "base6/82",
+      "productId": 274847,
+      "source": "matched",
+      "todayId": 274847,
+      "todaySource": "tcgdex"
+    },
+    {
+      "cardKey": "base6/83",
+      "productId": 274848,
+      "source": "matched",
+      "todayId": 274848,
       "todaySource": "tcgdex"
     },
     {
@@ -7100,108 +7047,10 @@
       "todaySource": "tcgdex"
     },
     {
-      "cardKey": "xy7/11",
-      "productId": 284192,
-      "source": "corrected",
-      "todayId": 284191,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/15",
-      "productId": 284196,
-      "source": "corrected",
-      "todayId": 284195,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/18",
-      "productId": 284199,
-      "source": "corrected",
-      "todayId": 284198,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/32",
-      "productId": 284213,
-      "source": "corrected",
-      "todayId": 284212,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/50",
-      "productId": 284231,
-      "source": "corrected",
-      "todayId": 284230,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/67",
-      "productId": 284248,
-      "source": "corrected",
-      "todayId": null,
-      "todaySource": null
-    },
-    {
       "cardKey": "xy7/75a",
       "productId": 295259,
       "source": "corrected",
       "todayId": 284256,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/84",
-      "productId": 284265,
-      "source": "corrected",
-      "todayId": 284188,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/86",
-      "productId": 284267,
-      "source": "corrected",
-      "todayId": 284206,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/87",
-      "productId": 284268,
-      "source": "corrected",
-      "todayId": 284208,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/89",
-      "productId": 284270,
-      "source": "corrected",
-      "todayId": 284217,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/90",
-      "productId": 284271,
-      "source": "corrected",
-      "todayId": 284218,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/91",
-      "productId": 284272,
-      "source": "corrected",
-      "todayId": 284223,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/93",
-      "productId": 284274,
-      "source": "corrected",
-      "todayId": 284238,
-      "todaySource": "tcgdex"
-    },
-    {
-      "cardKey": "xy7/94",
-      "productId": 284275,
-      "source": "corrected",
-      "todayId": 284249,
       "todaySource": "tcgdex"
     }
   ],
@@ -7338,16 +7187,16 @@
     "ambiguous": 5,
     "cards": 21583,
     "customSet": 6889,
-    "matched": 72,
+    "matched": 70,
     "missing": 14,
     "override": 35,
-    "stabilityKept": 149,
-    "tcgdex": 14424
+    "stabilityKept": 137,
+    "tcgdex": 14438
   },
   "versionSuffixSkippedByExpansion": {
     "1521": 9,
     "1536": 2,
-    "1537": 7,
+    "1537": 3,
     "1538": 3,
     "1548": 2,
     "1551": 1,
@@ -7381,6 +7230,6 @@
     "2407": 2,
     "2437": 1,
     "2644": 3,
-    "2921": 22
+    "2921": 23
   }
 }
