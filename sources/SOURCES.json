@@ -7,8 +7,8 @@
     "status": "frozen"
   },
   "tcgdex": {
-    "commit": "9558b1befb961733f17828ad32b2bc53d8e76782",
-    "fetchedAt": "2026-12-30T08:50:22.716Z",
+    "commit": "29eea8e833ef6054ca3bf0037e0e14e4680af28a",
+    "fetchedAt": "2027-01-01T09:02:39.672Z",
     "ref": "master",
     "repo": "tcgdex/cards-database",
     "status": "active"
